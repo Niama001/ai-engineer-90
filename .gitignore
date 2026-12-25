@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Data files made by my practice scripts
+scores.json
+sessions.json
