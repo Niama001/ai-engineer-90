@@ -18,11 +18,9 @@ class StudySession:
         self.completed = True 
 
 
-session = StudySession("Python", 60)
-print(session)
-print(session.is_long())
-
-session.finish()
-print(session.completed)
-
-print(session == StudySession("Python", 60, True))
+if __name__ == "__main__":
+    session = StudySession("Python", 60)
+    print(session)
+    print(session.is_long())
+    session.finish()
+    print(session.completed)
